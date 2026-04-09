@@ -1,0 +1,48 @@
+/* SPACINGS */
+.padding-block-sm {
+  padding-block: map-get($spacings, sm);
+}
+
+.padding-block-md {
+  padding-block: map-get($spacings, md);
+}
+
+.padding-block-lg {
+  padding-block: map-get($spacings, lg);
+}
+
+.padding-inline-sm {
+  padding-inline: map-get($spacings, sm);
+}
+
+.padding-inline-md {
+  padding-inline: map-get($spacings, md);
+}
+
+.padding-inline-lg {
+  padding-inline: map-get($spacings, lg);
+}
+
+.margin-block-sm {
+  margin-block: map-get($spacings, sm);
+}
+
+.margin-block-md {
+  margin-block: map-get($spacings, md);
+}
+
+.margin-block-lg {
+  margin-block: map-get($spacings, lg);
+}
+
+.margin-inline-sm {
+  margin-inline: map-get($spacings, sm);
+}
+
+.margin-inline-md {
+  margin-inline: map-get($spacings, md);
+}
+
+.margin-inline-lg {
+  margin-inline: map-get($spacings, lg);
+}
